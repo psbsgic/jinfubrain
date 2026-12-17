@@ -1,0 +1,13 @@
+languages:
+  en:
+    name: English
+    original: true
+  cn:
+    name: Chinese
+    international-name: Chinese
+    auto-import: from jinfubraincanvas.localization.cn import plcn, plcn_sz, z_besedo  # pylint: disable=wrong-import-order
+auto-import: |2
+  from jinfubraincanvas.localization import Translator  # pylint: disable=wrong-import-order
+  _tr = Translator("jinfubrain", "psbsgic.si", "jinfubrain")
+  del Translator
+encoding: "utf-8"

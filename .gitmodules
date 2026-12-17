@@ -1,0 +1,3 @@
+[submodule "doc/visual-programming"]
+	path = doc/visual-programming
+	url = https://github.com/psbsgic/jinfubrain-doc-visual-programming.git

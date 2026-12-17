@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=jinfubrain Data Mining
+GenericName=Data Mining Suite
+Comment=Explore, analyze, and visualize your data
+Exec=jinfubrain-canvas
+Icon=jinfubrain-canvas
+Terminal=false
+MimeType=application/x-extension-ows;
+Categories=Science;Education;ArtificialIntelligence;DataVisualization;NumericalAnalysis;Qt;
+Keywords=Machine Learning;Scientific Visualization;Statistical Analysis;

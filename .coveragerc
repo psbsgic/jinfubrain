@@ -1,0 +1,23 @@
+[run]
+parallel = 1
+concurrency =
+    multiprocessing
+    thread
+source =
+    jinfubrain
+omit =
+    jinfubrain/canvas/*
+    */tests/*
+    */setup.py
+    */*/setup.py
+    jinfubrain/classification/utils/fasterrisk/*
+
+[report]
+exclude_lines =
+    pragma: no cover
+    raise NotImplementedError
+    if __name__ == .__main__.:
+    except MemoryError
+    assert False
+    raise AssertionError
+    if (typing\.)?TYPE_CHECKING:

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg enable-background="new 0 0 24 24" version="1.1" viewBox="0 0 24 24" xml:space="preserve" xmlns="http://www.w3.org/2000/svg">
+<style type="text/css" id="current-color-scheme">
+* { color: #333; }
+.ColorScheme-Text { color: #333; }
+.ColorScheme-DisabledText { color: #666; }
+</style>
+<g class="ColorScheme-Text" style="fill:none; stroke:currentColor" stroke-miterlimit="10">
+<line x1="3.125" x2="17.375" y1="8.249" y2="8.249"/>
+<line x1="10.25" x2="10.25" y1="6.744" y2="9.754"/>
+<line x1="3.375" x2="3.375" y1="6.745" y2="9.753"/>
+<line x1="17.375" x2="17.375" y1="6.744" y2="9.754"/>
+<line x1="13.75" x2="13.75" y1="7.122" y2="9.376"/>
+<line x1="6.625" x2="6.625" y1="7.122" y2="9.376"/>
+<line x1="6.625" x2="20.875" y1="15.549" y2="15.549"/>
+<line x1="6.625" x2="6.625" y1="14.044" y2="17.055"/>
+<line x1="20.875" x2="20.875" y1="14.044" y2="17.055"/>
+<line x1="17.25" x2="17.25" y1="14.422" y2="16.676"/>
+<line x1="10.25" x2="10.25" y1="3.87" y2="20.129"/>
+<line x1="44.333" x2="44.333" y1="34.682" y2="36.936" stroke-width=".75"/>
+<line x1="13.75" x2="13.75" y1="14.422" y2="16.676"/>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+
+recursive-include jinfubrain *.pyx *.py *.c *.cpp README* LICENSE
+recursive-include jinfubrain/datasets *.tab *.basket *.info *.dst *.metadata
+
+recursive-include jinfubrain/tests *.tab *.basket *.xlsx *.xls *.pkl *.pkl.gz
+
+recursive-include jinfubrain/canvas *ico *.png *.svg *.ico
+recursive-include jinfubrain/canvas/workflows *.ows
+
+recursive-include jinfubrain/widgets *.png *.svg *.js *.css *.html
+recursive-include jinfubrain/widgets/tests *.tab
+recursive-include jinfubrain/widgets/data/tests *.tab *.txt *.foo *.xlsx
+recursive-include jinfubrain/widgets/tests/workflows *.ows
+
+recursive-include distribute *.svg *.desktop
+
+include requirements*.txt
+
+recursive-include i18n *.jaml *.yaml
+
+recursive-include doc/visual-programming/build/htmlhelp *
+
+include README.md
+include README.pypi
+include CONTRIBUTING.md
+include CHANGELOG.md
+include COPYING
+include LICENSE
+include setup.py
+include setup.cfg
+include pyproject.toml
